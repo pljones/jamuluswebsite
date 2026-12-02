@@ -20,7 +20,7 @@ Although you **can** install Jamulus on Android devices (and hear sound), we str
 
 ## Install the Android PoC
 
-New Jamulus builds require Android 8.1 or later. Devices running older versions cannot install or update to these builds; existing installations are unaffected.
+New Jamulus builds require Android 8.1 or later. Devices running Android 8.0 or earlier cannot install or update to these builds. Existing installations remain installed but won't receive these updates.
 
 If you do want to try Jamulus on Android:
 
